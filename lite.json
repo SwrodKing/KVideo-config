@@ -312,6 +312,14 @@
     "priority": 5
   },
   {
+    "id": "feifan1",
+    "name": "非凡线路1",
+    "baseUrl": "http://ffzy1.tv/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "zuidame",
     "name": "最大点播",
     "baseUrl": "http://zuidazy.me/api.php/provide/vod",
